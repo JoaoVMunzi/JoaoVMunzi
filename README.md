@@ -18,10 +18,6 @@ Sou economista, com cerca de 6 anos de experiência em consultoria financeira e 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![IA](https://img.shields.io/badge/IA-6E40C9?style=for-the-badge)
 
-## Projetos
-
-Projetos públicos em construção. Em breve eu publico por aqui exemplos de automação e modelagem financeira, sempre com dados fictícios ou públicos.
-
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/joao-vitor-mosele-munzi/)
